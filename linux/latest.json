@@ -1,32 +1,63 @@
 {
-  "version": "1.0.1",
-  "build": 2,
-  "date": "2026-11-18",
+  "version": "1.0.4",
+  "build": 3,
+  "date": "2026-12-08",
   "notes": {
     "new": {
       "en": [
-        "Help: on the computer in the menu and with the F1 key, on the phone in \"More\"; chapters with pictures in your language",
-        "The \"Season by crop\" report: several varieties and events can be chosen at once",
-        "A new \"Treatment temperature\" field for products; import from «Sadovnik» fills it in"
+        "\"Your own information\" for crops, varieties and plantings: lines like \"Pollinator — Red Haven\"; while you type a name, the names you have already used are suggested",
+        "Fruit trees and berry bushes have their own fields: planting pattern, flowering, cold, heat and shade; a particular tree or bush has \"Rootstock\" and \"Where and for how much bought\"",
+        "The plot plan: a bed, a building or the plot outline can be turned into a circle or an oval; a compass that can be turned; smooth zooming",
+        "On the computer several places on the plan can be selected with the Ctrl key as well as with Shift",
+        "The plot remembers the name of its town or village, not only the coordinates",
+        "One \"Harvest\" button instead of two, with a new \"Amount in your own words\" field (3 buckets, 5 jars)",
+        "Crops are filtered by three large groups: fruit and berries, vegetables and herbs, ornamentals and green manure",
+        "The button for adding seeds is now called \"Add seeds\"; trees and bushes have \"Bought saplings\" or \"Own saplings\" instead of seedlings",
+        "In reports a place without a name is labelled with its crop"
       ],
       "ru": [
-        "Справка: на компьютере в меню и по клавише F1, на телефоне — в «Ещё»; главы с картинками на вашем языке",
-        "Отчёт «Сезон по культуре»: можно выбрать сразу несколько сортов и событий",
-        "У препарата новое поле «Температура обработки»; перенос из «Садовника» его заполняет"
+        "«Своя информация» у культуры, сорта и посадки: строки вроде «Опылитель — Ред Хейвен»; при вводе названия подсказываются уже написанные",
+        "У плодовых и ягодных свои поля: схема посадки, цветение, холод, жара, тень; у конкретного дерева или куста — «Подвой» и «Где и за сколько куплено»",
+        "План участка: грядку, строение или контур участка можно сделать кругом или овалом; компас, который можно повернуть; плавный масштаб",
+        "На компьютере несколько мест на плане выбираются не только с клавишей Shift, но и с Ctrl",
+        "Участок запоминает название населённого пункта, а не только координаты",
+        "Одна кнопка «Собрать урожай» вместо двух, с новым полем «Сколько своими словами» (3 ведра, 5 банок)",
+        "Культуры отбираются по трём крупным группам: плодовые и ягодные, овощи и зелень, декоративные и сидераты",
+        "Кнопка добавления семян называется «Добавить семена»; у деревьев и кустов вместо рассады — «Купленные саженцы» или «Свои саженцы»",
+        "В отчётах место без названия подписано культурой"
       ],
       "uk": [
-        "Довідка: на комп'ютері в меню і за клавішею F1, на телефоні — у «Ще»; розділи з картинками вашою мовою",
-        "Звіт «Сезон за культурою»: можна вибрати одразу кілька сортів і подій",
-        "У препарату нове поле «Температура обробки»; перенесення із «Садівника» його заповнює"
+        "«Своя інформація» у культури, сорту й посадки: рядки на зразок «Запилювач — Ред Хейвен»; під час введення назви підказуються вже написані",
+        "У плодових і ягідних свої поля: схема посадки, цвітіння, холод, спека, тінь; у конкретного дерева чи куща — «Підщепа» і «Де і за скільки куплено»",
+        "План ділянки: грядку, будівлю або контур ділянки можна зробити колом чи овалом; компас, який можна повернути; плавне масштабування",
+        "На комп'ютері кілька місць на плані вибираються не лише з клавішею Shift, а й із Ctrl",
+        "Ділянка запам'ятовує назву населеного пункту, а не тільки координати",
+        "Одна кнопка «Зібрати урожай» замість двох, з новим полем «Скільки своїми словами» (3 відра, 5 банок)",
+        "Культури відбираються за трьома великими групами: плодові та ягідні, овочі та зелень, декоративні та сидерати",
+        "Кнопка додавання насіння називається «Додати насіння»; у дерев і кущів замість розсади — «Куплені саджанці» або «Власні саджанці»",
+        "У звітах місце без назви підписане культурою"
       ]
     },
-    "fix": {}
+    "fix": {
+      "en": [
+        "The weather did not come through on some Windows computers",
+        "On the phone the label of the first field in the \"Harvest\" window was cut off"
+      ],
+      "ru": [
+        "На части компьютеров с Windows не приходила погода",
+        "На телефоне в окне «Собрать урожай» обрезалась подпись первого поля"
+      ],
+      "uk": [
+        "На частині комп'ютерів з Windows не надходила погода",
+        "На телефоні у вікні «Зібрати урожай» обрізався підпис першого поля"
+      ]
+    }
   },
-  "file": "SadIOgorod-1.0.1-x86_64.AppImage",
-  "size": 22239736,
-  "sha256": "0160d6c3ba53ef25515fcdabb6053b74df175f5aa6bdcb669a9abe3266183eed",
+  "file": "SadIOgorod-1.0.4-x86_64.AppImage",
+  "size": 22366712,
+  "sha256": "5162eec32269e8ea59347a4000f0b77a20f964a51aa4bf9f2427b621728366a5",
   "urls": [
-    "https://dl.foleks.com/sadiogorod/linux/SadIOgorod-1.0.1-x86_64.AppImage",
-    "https://github.com/foleksapps/sadiogorod-releases/releases/download/v1.0.1%2B2/SadIOgorod-1.0.1-x86_64.AppImage"
+    "https://dl.foleks.com/sadiogorod/linux/SadIOgorod-1.0.4-x86_64.AppImage",
+    "https://github.com/foleksapps/sadiogorod-releases/releases/download/v1.0.4%2B3/SadIOgorod-1.0.4-x86_64.AppImage"
   ]
 }
